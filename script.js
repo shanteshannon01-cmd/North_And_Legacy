@@ -23,6 +23,18 @@ const askButton = document.getElementById("ask-btn");
 const statusText = document.getElementById("status");
 const message = document.getElementById("messages");
 
+let themeButton = document.querySelector("#theme-btn");
+
+function toggleTheme() {
+  document.body.classList.toggle("dark");
+  if (document.body.classList.contains("dark")) {
+    themeButton.textContent = "Light mode";
+  } else {
+    themeButton.textContent = "Dark mode";
+  }
+}
+
+themeButton.addEventListener("click", toggleTheme);
 
 function addMessage(who, text) {
     const bubble = document.createElement("p");

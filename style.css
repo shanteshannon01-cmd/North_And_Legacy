@@ -1,3 +1,28 @@
+:root {
+  --page-bg:rgb(243, 243, 245);
+  --text:navy;
+  --brand:gold;
+}
+body.dark {
+    background-color: var(--page-bg);
+}
+
+body.dark p{
+    color: var(--text);
+}
+
+body.dark header{
+    background-color: var(--page-bg);
+    
+}
+body.dark nav a{
+    color: var(--text);
+}
+
+body.dark ul {
+    color: var(--text);
+}
+    
 
 
 #logo{
