@@ -46,7 +46,7 @@
         <li>
           <span class="text-yellow-500">|</span>
           <a href="#services"
-             class="hover:text-yellow-500 hover:underline hover:decoration-white transition-all hover:text-2xl hover:tracking-[2px]">
+             class="hover:text-yellow-500 hover:underline hover:decoration-white transition-all hover:text-xl hover:tracking-[2px]">
              Services
           </a>
         </li>
@@ -54,7 +54,7 @@
         <li>
           <span class="text-yellow-500">|</span>
           <a href="#prices"
-             class="hover:text-yellow-500 hover:underline hover:decoration-white transition-all hover:text-2xl hover:tracking-[2px]">
+             class="hover:text-yellow-500 hover:underline hover:decoration-white transition-all hover:text-xl hover:tracking-[2px]">
              Prices
           </a>
         </li>
@@ -62,7 +62,7 @@
         <li>
           <span class="text-yellow-500">|</span>
           <a href="#hours"
-             class="hover:text-yellow-500 hover:underline hover:decoration-white transition-all hover:text-2xl hover:tracking-[2px]">
+             class="hover:text-yellow-500 hover:underline hover:decoration-white transition-all hover:text-xl hover:tracking-[2px]">
              Hours &amp; Location
           </a>
         </li>
@@ -70,14 +70,13 @@
         <li>
           <span class="text-yellow-500">|</span>
           <a href="#chat"
-             class="hover:text-yellow-500 hover:underline hover:decoration-white transition-all hover:text-2xl hover:tracking-[2px]">
+             class="hover:text-yellow-500 hover:underline hover:decoration-white transition-all hover:text-xl hover:tracking-[2px]">
              Ask Corporal North
           </a>
         </li>
-
-    
-      </ul>
+   </ul>
     </nav>
+    <button id="theme-btn" class="bg-yellow-500 rounded-xl py-2 px-3 lg:ml-10 mr-5 mt-1 text-lg hover:text-xl">Dark Mode</button>
 
   </div>
 
@@ -180,9 +179,14 @@
           <div id="status" class="text-sm text-stone-500 mb-3"></div>
 
           <div class="flex gap-3">
-            <input type="text" id="question" placeholder="What services do you offer?" class="flex-1 rounded-lg border border-stone-300 px-4 py-2.5 text-sm text-center">
-          <button id="ask-btn" class="bg-yellow-500 py-2 px-3 lg:ml-20 mt-1 text-lg hover: text-xl p-5">Ask Corporal North</button>
+            <input type="text" id="question" placeholder="What services do you offer?" class="flex-1 rounded-lg border border-stone-300 px-4 py-2.5 text-xl text-center">
+          <button id="ask-btn" class="bg-yellow-500 rounded-xl py-2 px-3 lg:ml-20 mt-1 text-lg hover:text-xl p-5">Ask Corporal North</button>
           </div>
+          <p class="mt-4 mb-4 font-bold text-stone-600">Try Asking:</p>
+          <div class="flex flex-wrap gap-3">
+            <button id="services-quick" class="bg-stone-200 rounded-xl py-2 px-3 lg:ml-20 mt-1 text-sm  hover:text-lg p-5">What services do you offer?</button>
+            <button id="location-quick" class="bg-stone-200 rounded-xl py-2 px-3 lg:ml-20 mt-1 text-sm  hover:text-lg p-5">What are your hours and location?</button>
+            <button id="contact-quick" class="bg-stone-200 rounded-xl py-2 px-3 lg:ml-20 mt-1 text-sm  hover:text-lg p-5">How do i contact you?</button>
         </div>
       </div>
      </section>

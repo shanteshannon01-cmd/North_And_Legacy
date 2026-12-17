@@ -23,6 +23,7 @@ const askButton = document.getElementById("ask-btn");
 const statusText = document.getElementById("status");
 const message = document.getElementById("messages");
 
+
 function addMessage(who, text) {
     const bubble = document.createElement("p");
     bubble.textContent = text;
@@ -76,3 +77,29 @@ catch (error){
 }
 
 askButton.addEventListener("click", askUs);
+
+const serviceQuick = document.getElementById("services-quick");
+const locationQuick = document.getElementById("location-quick");
+const contactQuick = document.getElementById("contact-quick");
+
+serviceQuick.addEventListener("click", function (){
+    questionBox.value = "What services do you offer?";
+    askUs();
+});
+
+locationQuick.addEventListener("click", function (){
+    questionBox.value = "What are your hours and location?";
+    askUs();
+});
+
+contactQuick.addEventListener("click", function (){
+    questionBox.value = "How do i contact you?";
+    askUs();
+});
+
+questionBox.addEventListener("keydown", function(event){
+    if(event.key === "Enter"){
+        askUs();
+    }
+})
+
