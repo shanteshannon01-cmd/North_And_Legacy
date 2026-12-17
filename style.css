@@ -1,7 +1,9 @@
-img {
-    width:250px;
-    height:125px;
 
+
+#logo{
+    height:auto;
+    width: 175px; 
+    object-fit:fill;
 }
 
 #hero img {
@@ -9,3 +11,8 @@ img {
     height:400px;
 
 }
+h2, h3{
+    line-height: 65px;
+    /* margin-left: 100px; */
+}
+
